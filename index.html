@@ -311,10 +311,56 @@
   </div>
 </div></section>
 
+<!-- CLIENT RESULTS -->
+<section class="bg-alt" id="results"><div class="section" style="max-width:1000px;">
+  <h2 class="big center">Brandon T. &mdash; 41 weeks.</h2>
+  <p class="sub center">Full-time job, kids in travel soccer, no days off from life. A structured cut, then straight into a growth phase &mdash; every decision made off his weekly check-ins.</p>
+  <div class="case-stats">
+    <div><b>&minus;18 lb</b><span>on the cut</span></div>
+    <div><b>+11 lb</b><span>growth phase</span></div>
+    <div><b>41</b><span>weeks of check-ins</span></div>
+  </div>
+  <div class="case-tabs" role="group" aria-label="Photo angle">
+    <button type="button" aria-pressed="true" data-view="front">Front</button>
+    <button type="button" aria-pressed="false" data-view="back">Back</button>
+  </div>
+  <div class="case-row" data-row="front">
+    <figure><img src="bt-front-jan.jpg" alt="Brandon, front, January at 234 lb" loading="lazy"><figcaption><b>Week 1 &middot; 234 lb</b>Starting point</figcaption></figure>
+    <figure class="pivot"><img src="bt-front-aug.jpg" alt="Brandon, front, August at 218 lb" loading="lazy"><figcaption><b>Week 31 &middot; 218 lb</b>Cut done &mdash; growth begins</figcaption></figure>
+    <figure><img src="bt-front-oct.jpg" alt="Brandon, front, October at 227 lb" loading="lazy"><figcaption><b>Week 40 &middot; 227 lb</b>Growth phase</figcaption></figure>
+  </div>
+  <div class="case-row" data-row="back" hidden>
+    <figure><img src="bt-back-jan.jpg" alt="Brandon, back, January at 234 lb" loading="lazy"><figcaption><b>Week 1 &middot; 234 lb</b>Starting point</figcaption></figure>
+    <figure class="pivot"><img src="bt-back-aug.jpg" alt="Brandon, back, August at 218 lb" loading="lazy"><figcaption><b>Week 31 &middot; 218 lb</b>Cut done &mdash; growth begins</figcaption></figure>
+    <figure><img src="bt-back-oct.jpg" alt="Brandon, back, October at 227 lb" loading="lazy"><figcaption><b>Week 40 &middot; 227 lb</b>Growth phase</figcaption></figure>
+  </div>
+  <blockquote class="case-quote">
+    <p>&ldquo;I've never had this much control over my waistline, and it's fantastic. My genetics are fat-belly men &mdash; being able to wear muscle shirts at soccer practice with no gut is amazing.&rdquo;</p>
+    <footer>Brandon T. &middot; 1:1 coaching client</footer>
+  </blockquote>
+</div></section>
+<script>
+document.querySelectorAll('.case-tabs button').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.getAttribute('data-view');
+  document.querySelectorAll('.case-tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+  document.querySelectorAll('.case-row').forEach(function(r){r.hidden=r.getAttribute('data-row')!==v;});
+});});
+</script>
+
 <!-- PROOF -->
 <section class="section" style="max-width:1050px;">
   <h2 class="big center" style="margin-bottom:56px;">What clients actually say.</h2>
   <div class="quotes">
+    <blockquote class="q">
+      <p>&ldquo;I'm getting a lot of comments on my physique &mdash; more than usual. People think I'm a bodybuilder and I've never competed. I'm feeling a lot wider. Skinny jeans don't fit anymore.&rdquo;</p>
+      <p style="color:#B0B0B0;line-height:1.7;font-size:1rem;margin:0 0 20px;">&ldquo;I looked back at my check-ins from June &mdash; about the same weight, and what a difference.&rdquo;</p>
+      <footer>Brandon T. &middot; 1:1 coaching client</footer>
+    </blockquote>
+    <blockquote class="q">
+      <p>&ldquo;I'm very happy with my progress. I know we have a process, and I'm enjoying it. I'm very thankful for your coaching style keeping me focused on the goal &mdash; I've learned so much about myself.&rdquo;</p>
+      <p style="color:#B0B0B0;line-height:1.7;font-size:1rem;margin:0 0 20px;">&ldquo;I've felt really good during this growth phase and I'm having fun with it all.&rdquo;</p>
+      <footer>Brandon T. &middot; 1:1 coaching client</footer>
+    </blockquote>
     <blockquote class="q">
       <p>&ldquo;Following your direction has given me more confidence in the process. I'm in uncharted territory — I've never been this deep or this consistent in one direction. Your confidence in me, and your stern, no-nonsense approach, has brought out the best in me.&rdquo;</p>
       <p style="color:#B0B0B0;line-height:1.7;font-size:1rem;margin:0 0 20px;">&ldquo;My wife has even seen a change in my drive.&rdquo;</p>

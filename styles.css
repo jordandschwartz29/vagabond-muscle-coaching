@@ -99,6 +99,26 @@ blockquote.q{margin:0;background:var(--card);border-top:3px solid var(--gold);pa
 blockquote.q p{line-height:1.7;color:#DDD;font-size:1.05rem;margin:0 0 18px;}
 blockquote.q footer{color:var(--gold);font-size:0.86rem;letter-spacing:0.06em;text-transform:uppercase;}
 
+/* client case study */
+.case-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;margin:0 0 40px;}
+.case-stats div{text-align:center;}
+.case-stats b{display:block;color:var(--gold);font-size:1.9rem;font-weight:700;line-height:1.1;}
+.case-stats span{color:var(--text-dim);font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;}
+.case-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 12px;}
+.case-row figure{margin:0;position:relative;}
+.case-row img{width:100%;aspect-ratio:7/10;object-fit:cover;display:block;background:#1a1a1a;}
+.case-row figcaption{font-size:0.74rem;letter-spacing:0.08em;text-transform:uppercase;padding-top:10px;color:var(--text-muted);line-height:1.4;}
+.case-row figcaption b{display:block;color:#fff;font-size:0.9rem;letter-spacing:0.04em;}
+.case-row figure.pivot figcaption b{color:var(--gold);}
+.case-tabs{display:flex;justify-content:center;gap:8px;margin:0 0 18px;}
+.case-tabs button{background:none;border:1px solid var(--border-soft);color:var(--text-muted);font:inherit;font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;cursor:pointer;}
+.case-tabs button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold);}
+.case-row[hidden]{display:none;}
+.case-quote{max-width:760px;margin:44px auto 0;text-align:center;}
+.case-quote p{font-size:1.35rem;line-height:1.55;color:#fff;margin:0 0 14px;font-weight:500;}
+.case-quote footer{color:var(--gold);font-size:0.86rem;letter-spacing:0.06em;text-transform:uppercase;}
+@media (max-width:600px){.case-row{gap:6px;}.case-row figcaption{font-size:0.64rem;}.case-row figcaption b{font-size:0.78rem;}.case-quote p{font-size:1.12rem;}.case-stats b{font-size:1.5rem;}}
+
 /* service cards */
 .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
 .svc .card{background:var(--card);border:1px solid var(--border);padding:36px 30px;}
