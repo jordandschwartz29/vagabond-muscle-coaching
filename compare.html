@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compare the Tiers — Vagabond Muscle Coaching</title>
+<meta name="description" content="Foundations, Coached and Premium 1:1 side by side. Compare what you get first, then see pricing for the tier that fits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .cmp-wrap{overflow-x:auto;border:1px solid var(--border);}
+  table.cmp{width:100%;border-collapse:collapse;min-width:720px;background:var(--card);}
+  .cmp th,.cmp td{padding:16px 18px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;font-size:0.95rem;}
+  .cmp thead th{background:var(--bg-alt);color:#fff;font-size:1.15rem;position:relative;}
+  .cmp thead th .tag{display:block;color:var(--text-dim);font-size:0.85rem;font-weight:400;margin-top:4px;}
+  .cmp thead th.feature{border-top:2px solid var(--gold);}
+  .cmp tbody th{color:var(--text-dim);font-weight:500;width:22%;font-size:0.88rem;letter-spacing:0.02em;}
+  .cmp td{color:var(--text-muted);width:26%;}
+  .cmp td.no{color:var(--text-faint);}
+  .cmp td strong{color:#fff;font-weight:600;}
+  .cmp tfoot td{border-bottom:0;padding:22px 18px;}
+  .cmp .ribbon{position:static;display:inline-block;margin-left:8px;vertical-align:middle;}
+  .pricing{display:none;margin:56px auto 0;max-width:960px;}
+  .pricing.open{display:block;}
+  .pricing h2{color:#fff;font-size:clamp(1.6rem,3.4vw,2.2rem);margin:0 0 8px;}
+  .opts{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin:28px 0 0;}
+  .opt{background:var(--card);border:1px solid var(--border);padding:26px 22px;display:flex;flex-direction:column;}
+  .opt.best{border:2px solid var(--gold);}
+  .opt h3{color:#fff;font-size:1.05rem;margin:0 0 10px;}
+  .opt .amt{color:var(--gold);font-size:1.7rem;font-weight:700;margin:0;}
+  .opt .per{color:var(--text-dim);font-size:0.88rem;margin:4px 0 14px;}
+  .opt .save{color:#fff;font-size:0.9rem;margin:0 0 6px;}
+  .opt .extra{color:var(--text-muted);font-size:0.86rem;margin:0 0 18px;flex-grow:1;}
+  .opt .btn{padding:13px 18px;font-size:0.95rem;}
+  .pricing .note{text-align:left;}
+  .swipe{display:none;color:var(--text-dim);font-size:0.85rem;text-align:right;margin:0 0 8px;}
+  @media (max-width:760px){
+    .swipe{display:block;}
+    table.cmp{min-width:640px;}
+    .cmp th,.cmp td{padding:12px 12px;font-size:0.86rem;}
+    .cmp thead th{font-size:1rem;}
+    .cmp tbody th,.cmp thead th:first-child,.cmp tfoot td:first-child{position:sticky;left:0;z-index:1;background:var(--bg-alt);width:96px;min-width:96px;}
+    .cmp .btn{padding:12px 10px;font-size:0.85rem;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="announce">Hypertrophy coaching for men who are done drifting · Roster kept small · Applications reviewed personally</div>
+  <nav class="nav"><div class="nav-inner">
+    <a class="brand" href="/"><img src="vm-logo.png" alt="Vagabond Muscle logo">Vagabond Muscle Coaching</a>
+    <div class="nav-links">
+      <a href="/#coaching-tiers">Coaching</a><a href="/#onetime">One-Time Services</a>
+      <a href="/supplements">Supplements</a><a href="/about">About</a><a href="/questions">Questions</a><a href="/resources">Resources</a><a href="/mens-study">Men’s Study</a><a href="/apply">Apply</a>
+    </div>
+  </div></nav>
+</header>
+
+<section class="section">
+  <h1 class="center" style="font-size:clamp(2rem,5vw,3rem);color:#fff;margin:0 0 14px;">Compare the tiers</h1>
+  <p class="sub center">Same programming standard in every tier — what changes is how often I'm in it with you. Compare first. When you know which one fits, see its pricing.</p>
+
+  <p class="swipe">Swipe to compare all three →</p>
+  <div class="cmp-wrap">
+  <table class="cmp">
+    <thead>
+      <tr>
+        <th></th>
+        <th>Foundations<span class="tag">The Plan, Without the Hand-Holding</span></th>
+        <th>Coached<span class="tag">Structure Plus Accountability</span></th>
+        <th class="feature">Premium 1:1<span class="ribbon">Most Access</span><span class="tag">Full Access. Nothing Left to Chance.</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><th>Best for</th><td>Self-driven lifters — you bring the discipline, I bring the plan</td><td>Lifters who need someone reviewing their week and telling them what to change</td><td>The closest thing to having me in your corner daily</td></tr>
+      <tr><th>Training program</th><td>Goal-matched program — full gym, home setup, or dumbbells only</td><td>Custom program matched to your goals, schedule, and equipment</td><td>Fully custom hypertrophy programming</td></tr>
+      <tr><th>Program updates</th><td>Monthly</td><td>Evolves as you progress</td><td><strong>Adjusted weekly</strong></td></tr>
+      <tr><th>Nutrition</th><td>Simple macro targets + starter nutrition guide</td><td>Macro targets + food guidance built around how you actually eat</td><td>Personalized nutrition protocol, managed in detail</td></tr>
+      <tr><th>Check-ins</th><td>Monthly check-in</td><td>Every two weeks</td><td><strong>Weekly</strong></td></tr>
+      <tr><th>Video feedback</th><td class="no">—</td><td>Video check-ins every two weeks</td><td><strong>Weekly video review</strong> — technique, conditioning, trends</td></tr>
+      <tr><th>Messaging</th><td class="no">—</td><td>In-app messaging, answered within 24–48 hours</td><td><strong>Priority direct messaging</strong> — you talk to me, not an assistant</td></tr>
+      <tr><th>Tracking</th><td>Full app access: workout tracking, habits, plain-language education</td><td>Habit tracking and progress reviews</td><td>Recovery, sleep, and biofeedback tracking</td></tr>
+      <tr><th>Blood work review</th><td class="no">—</td><td class="no">—</td><td><strong>Included</strong></td></tr>
+      <tr><th>Contest prep</th><td class="no">—</td><td class="no">—</td><td><strong>Included</strong> when you're ready for the stage</td></tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td></td>
+        <td><a class="btn btn-outline btn-block" href="#pricing-foundations" data-tier="foundations">See Foundations pricing</a></td>
+        <td><a class="btn btn-outline btn-block" href="#pricing-coached" data-tier="coached">See Coached pricing</a></td>
+        <td><a class="btn btn-gold btn-block" href="#pricing-premium" data-tier="premium">See Premium pricing</a></td>
+      </tr>
+    </tfoot>
+  </table>
+  </div>
+  <p class="note">Not sure which tier fits? <a href="/apply">Apply</a> and I'll tell you honestly.</p>
+
+  <!-- FOUNDATIONS PRICING -->
+  <div class="pricing" id="pricing-foundations">
+    <h2>Foundations pricing</h2>
+    <p class="muted">Paid-in-full options are charged once, up front, and lock that rate for life.</p>
+    <div class="opts">
+      <div class="opt"><h3>Monthly</h3><p class="amt">$200</p><p class="per">per month</p><p class="extra">Month to month.</p><a class="btn btn-outline btn-block" href="https://jor08.kahunas.app/package-intent/519eeaee-7921-5df3-83c3-abe61eb9e4ec">Start monthly</a></div>
+      <div class="opt"><h3>3 months · paid in full</h3><p class="amt">$525</p><p class="per">$175/mo equivalent</p><p class="save">Save $75 vs monthly</p><p class="extra">No long-term lock-in.</p><a class="btn btn-outline btn-block" href="https://jor08.kahunas.app/package-intent/791d45ef-6c7f-5464-b5c2-3747fd228c08">Start 3 months</a></div>
+      <div class="opt"><h3>6 months · paid in full</h3><p class="amt">$1,080</p><p class="per">$180/mo equivalent</p><p class="save">Save $120 vs monthly</p><p class="extra">Rate locked at $180 for life.</p><a class="btn btn-outline btn-block" href="https://jor08.kahunas.app/package-intent/1c03703e-ef0e-5328-ad98-0269f356353e">Start 6 months</a></div>
+      <div class="opt best"><h3>12 months · paid in full</h3><p class="amt">$2,040</p><p class="per">$170/mo equivalent</p><p class="save">Save $360 vs monthly</p><p class="extra">Rate locked at $170 for life.</p><a class="btn btn-gold btn-block" href="https://jor08.kahunas.app/package-intent/0ae67590-5544-586e-9d05-8196c3465d73">Start 12 months</a></div>
+    </div>
+  </div>
+
+  <!-- COACHED PRICING -->
+  <div class="pricing" id="pricing-coached">
+    <h2>Coached pricing</h2>
+    <p class="muted">Paid-in-full options are charged once, up front, and lock that rate for life.</p>
+    <div class="opts">
+      <div class="opt"><h3>Monthly</h3><p class="amt">$300</p><p class="per">per month</p><p class="extra">Month to month.</p><a class="btn btn-outline btn-block" href="https://jor08.kahunas.app/package-intent/76b49bab-90f4-5052-8464-50f5be908ead">Start monthly</a></div>
+      <div class="opt"><h3>3 months · paid in full</h3><p class="amt">$825</p><p class="per">$275/mo equivalent</p><p class="save">Save $75 vs monthly</p><p class="extra">No long-term lock-in.</p><a class="btn btn-outline btn-block" href="https://jor08.kahunas.app/package-intent/8d96bbb0-ee8a-5c1b-aebc-02a16909b2aa">Start 3 months</a></div>
+      <div class="opt"><h3>6 months · paid in full</h3><p class="amt">$1,620</p><p class="per">$270/mo equivalent</p><p class="save">Save $180 vs monthly</p><p class="extra">Rate locked at $270 for life.</p><a class="btn btn-outline btn-block" href="https://jor08.kahunas.app/package-intent/291785a8-f973-55b1-9cee-1ac27f4e5962">Start 6 months</a></div>
+      <div class="opt best"><h3>12 months · paid in full</h3><p class="amt">$3,060</p><p class="per">$255/mo equivalent</p><p class="save">Save $540 vs monthly</p><p class="extra">Rate locked at $255 for life.</p><a class="btn btn-gold btn-block" href="https://jor08.kahunas.app/package-intent/dbf4b210-ee24-583f-9922-e15b55219899">Start 12 months</a></div>
+    </div>
+  </div>
+
+  <!-- PREMIUM PRICING -->
+  <div class="pricing" id="pricing-premium">
+    <h2>Premium 1:1 pricing</h2>
+    <p class="muted">Paid-in-full options are charged once, up front, and lock that rate for life.</p>
+    <div class="opts">
+      <div class="opt"><h3>Monthly</h3><p class="amt">$400</p><p class="per">per month</p><p class="extra">Month to month.</p><a class="btn btn-outline btn-block" href="https://jor08.kahunas.app/package-intent/f865ba38-600d-55ba-85dd-788690e1ce6d">Start monthly</a></div>
+      <div class="opt"><h3>3 months · paid in full</h3><p class="amt">$1,125</p><p class="per">$375/mo equivalent</p><p class="save">Save $75 vs monthly</p><p class="extra">Blood work review included (1 per 6 months of coaching).</p><a class="btn btn-outline btn-block" href="https://jor08.kahunas.app/package-intent/2f0d28bb-00a8-5cc1-975f-85cc3bc4275a">Start 3 months</a></div>
+      <div class="opt"><h3>6 months · paid in full</h3><p class="amt">$2,160</p><p class="per">$360/mo equivalent</p><p class="save">Save $240 vs monthly</p><p class="extra">2 full blood work reviews included. Rate locked at $360 for life.</p><a class="btn btn-outline btn-block" href="https://jor08.kahunas.app/package-intent/6ae1fb76-0b02-580d-9c01-4ca0f50a1fbc">Start 6 months</a></div>
+      <div class="opt best"><h3>12 months · paid in full</h3><p class="amt">$4,080</p><p class="per">$340/mo equivalent</p><p class="save">Save $720 vs monthly</p><p class="extra">2 full blood work reviews + 1 in-person session (Pattaya) included. Rate locked at $340 for life.</p><a class="btn btn-gold btn-block" href="https://jor08.kahunas.app/package-intent/21754aef-b4a8-5f96-aea1-222ec1a46022">Start 12 months</a></div>
+    </div>
+    <p class="note">Veteran, active duty, law enforcement, fire, or EMS? Premium 1:1 is $300/month instead of $400 — <a href="/veteran">see the Veteran &amp; First Responder rate</a> and DM me proof of service before purchasing.</p>
+  </div>
+</section>
+
+<footer class="foot"><div class="foot-inner">
+  <div class="foot-links"><a href="/apply">Apply</a><a href="/about">About</a><a href="/questions">Questions</a><a href="/supplements">Supplements</a><a href="/resources">Resources</a><a href="/mens-study">Men’s Study</a></div>
+  <div>Vagabond Muscle Coaching · Pattaya, Thailand · Coaching worldwide</div>
+  <p class="fine">Some links on this site are affiliate links; I may earn a commission at no additional cost to you. Statements have not been evaluated by the FDA and are not intended to diagnose, treat, cure, or prevent any disease. Research compounds are not for human consumption. Consult your physician before starting any new supplement or program. © Vagabond Muscle Coaching.</p>
+</div></footer>
+<script src="main.js" defer></script>
+<script>
+// Pricing stays hidden until a tier is chosen. Only one tier's pricing shows at a time.
+(function () {
+  function show(id) {
+    var panels = document.querySelectorAll('.pricing');
+    for (var i = 0; i < panels.length; i++) panels[i].classList.toggle('open', panels[i].id === id);
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  var links = document.querySelectorAll('[data-tier]');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      e.preventDefault();
+      var id = 'pricing-' + this.getAttribute('data-tier');
+      history.replaceState(null, '', '#' + id);
+      show(id);
+    });
+  }
+  if (/^#pricing-/.test(location.hash)) show(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>
